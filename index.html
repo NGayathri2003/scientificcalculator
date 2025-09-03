@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Scientific Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="calculator-container">
+        <div class="calculator">
+            <div class="header">
+                <h1>Advanced Scientific Calculator</h1>
+                <div class="mode-selector">
+                    <button class="mode-btn active" data-mode="deg">DEG</button>
+                    <button class="mode-btn" data-mode="rad">RAD</button>
+                    <button class="mode-btn" data-mode="grad">GRAD</button>
+                </div>
+            </div>
+
+            <div class="display-section">
+                <div class="memory-display" id="memoryDisplay">M: 0</div>
+                <div class="history-display" id="historyDisplay"></div>
+                <div class="main-display">
+                    <input type="text" id="display" class="display-input" value="0" readonly>
+                </div>
+                <div class="expression-display" id="expressionDisplay"></div>
+            </div>
+
+            <div class="button-grid">
+                <!-- Memory and Clear Functions -->
+                <button class="btn memory-btn" data-action="mc">MC</button>
+                <button class="btn memory-btn" data-action="mr">MR</button>
+                <button class="btn memory-btn" data-action="m+">M+</button>
+                <button class="btn memory-btn" data-action="m-">M-</button>
+                <button class="btn memory-btn" data-action="ms">MS</button>
+
+                <!-- Advanced Functions Row 1 -->
+                <button class="btn function-btn" data-function="sin">sin</button>
+                <button class="btn function-btn" data-function="cos">cos</button>
+                <button class="btn function-btn" data-function="tan">tan</button>
+                <button class="btn function-btn" data-function="asin">sin⁻¹</button>
+                <button class="btn function-btn" data-function="acos">cos⁻¹</button>
+
+                <!-- Advanced Functions Row 2 -->
+                <button class="btn function-btn" data-function="atan">tan⁻¹</button>
+                <button class="btn function-btn" data-function="sinh">sinh</button>
+                <button class="btn function-btn" data-function="cosh">cosh</button>
+                <button class="btn function-btn" data-function="tanh">tanh</button>
+                <button class="btn function-btn" data-function="log10">log</button>
+
+                <!-- Advanced Functions Row 3 -->
+                <button class="btn function-btn" data-function="ln">ln</button>
+                <button class="btn function-btn" data-function="exp">e^x</button>
+                <button class="btn function-btn" data-function="pow10">10^x</button>
+                <button class="btn function-btn" data-function="sqrt">√</button>
+                <button class="btn function-btn" data-function="cbrt">∛</button>
+
+                <!-- Power and Root Functions -->
+                <button class="btn function-btn" data-function="pow2">x²</button>
+                <button class="btn function-btn" data-function="pow3">x³</button>
+                <button class="btn operator-btn" data-value="^">x^y</button>
+                <button class="btn function-btn" data-function="nthroot">ʸ√x</button>
+                <button class="btn function-btn" data-function="factorial">n!</button>
+
+                <!-- Special Functions -->
+                <button class="btn function-btn" data-function="abs">|x|</button>
+                <button class="btn function-btn" data-function="floor">⌊x⌋</button>
+                <button class="btn function-btn" data-function="ceil">⌈x⌉</button>
+                <button class="btn function-btn" data-function="round">round</button>
+                <button class="btn function-btn" data-function="random">rand</button>
+
+                <!-- Constants and Special Values -->
+                <button class="btn constant-btn" data-value="π">π</button>
+                <button class="btn constant-btn" data-value="e">e</button>
+                <button class="btn constant-btn" data-value="φ">φ</button>
+                <button class="btn operator-btn" data-value="(">(</button>
+                <button class="btn operator-btn" data-value=")">)</button>
+
+                <!-- Clear Functions -->
+                <button class="btn clear-btn" data-action="ac">AC</button>
+                <button class="btn clear-btn" data-action="c">C</button>
+                <button class="btn clear-btn" data-action="del">DEL</button>
+                <button class="btn operator-btn" data-value="%">%</button>
+                <button class="btn operator-btn" data-value="/">÷</button>
+
+                <!-- Number Pad and Basic Operations -->
+                <button class="btn number-btn" data-value="7">7</button>
+                <button class="btn number-btn" data-value="8">8</button>
+                <button class="btn number-btn" data-value="9">9</button>
+                <button class="btn operator-btn" data-value="*">×</button>
+                <button class="btn function-btn" data-function="reciprocal">1/x</button>
+
+                <button class="btn number-btn" data-value="4">4</button>
+                <button class="btn number-btn" data-value="5">5</button>
+                <button class="btn number-btn" data-value="6">6</button>
+                <button class="btn operator-btn" data-value="-">-</button>
+                <button class="btn function-btn" data-action="toggle-sign">±</button>
+
+                <button class="btn number-btn" data-value="1">1</button>
+                <button class="btn number-btn" data-value="2">2</button>
+                <button class="btn number-btn" data-value="3">3</button>
+                <button class="btn operator-btn" data-value="+">+</button>
+                <button class="btn function-btn" data-function="percent">%</button>
+
+                <button class="btn number-btn zero-btn" data-value="0">0</button>
+                <button class="btn number-btn" data-value=".">.</button>
+                <button class="btn function-btn" data-function="scientific">EXP</button>
+                <button class="btn equals-btn" data-action="equals">=</button>
+            </div>
+
+            <div class="footer">
+                <div class="info-panel">
+                    <span id="angleMode">Angle Mode: DEG</span>
+                    <span id="errorStatus"></span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
